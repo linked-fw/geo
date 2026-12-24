@@ -1,0 +1,51 @@
+{
+  "name": "@_linked/geo",
+  "version": "0.0.0",
+  "description": "Geometry in Linked queries: values, spatial filters, distances, areas and set operations (GeoSPARQL)",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/esm/index.js",
+  "module": "lib/esm/index.js",
+  "types": "lib/esm/index.d.ts",
+  "sideEffects": true,
+  "files": [
+    "lib",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./lib/esm/index.d.ts",
+      "import": "./lib/esm/index.js"
+    },
+    "./*.js": {
+      "types": "./lib/esm/*.d.ts",
+      "import": "./lib/esm/*.js"
+    },
+    "./*": {
+      "types": "./lib/esm/*.d.ts",
+      "import": "./lib/esm/*.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && tsc -p tsconfig-tests.json && node --test '.test-build/**/*.test.js'"
+  },
+  "peerDependencies": {
+    "@_linked/core": "^5.1.0"
+  },
+  "devDependencies": {
+    "@_linked/core": "^5.1.0",
+    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/cli": "^3.0.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/linked-fw/geo.git"
+  }
+}
