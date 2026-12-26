@@ -3,6 +3,9 @@
   "version": "0.0.0",
   "description": "Geometry in Linked queries: values, spatial filters, distances, areas and set operations (GeoSPARQL)",
   "license": "MIT",
+  "linked": {
+    "kind": "library"
+  },
   "type": "module",
   "main": "lib/esm/index.js",
   "module": "lib/esm/index.js",
